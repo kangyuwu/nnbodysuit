@@ -47,3 +47,19 @@
 - 艾爾登法環、黑暗靈魂：只確認盔甲是鐵板製，沒找到描述甲下內襯的頁面，改用中世紀絎縫襯衣資料。
 - 燕雲十六聲、崩壞3rd：沒找到能確認緊身衣設計的頁面。
 - 劍星官方數位設定集：頁面讀取失敗（403），沒看。
+
+## 女泳裝與比基尼系列（2026-12-30 新增）
+
+| 來源 | 狀態 |
+|---|---|
+| 潛水衣（全身款、短袖短褲款）：https://en.wikipedia.org/wiki/Wetsuit | 已看 |
+| 全身競速泳衣：https://en.wikipedia.org/wiki/LZR_Racer | 已看 |
+| 防曬衝浪衣：https://en.wikipedia.org/wiki/Rash_guard | 已看 |
+| 全包式泳裝：https://en.wikipedia.org/wiki/Burkini | 已看 |
+| 泳裝總表（kneeskin、tankini 等）：https://en.wikipedia.org/wiki/Swimsuit | 已看 |
+| 連身泳衣（racerback）：https://en.wikipedia.org/wiki/One-piece_swimsuit | 已看 |
+| 比基尼：https://en.wikipedia.org/wiki/Bikini | 已看 |
+| 比基尼變化款（string、bandeau、tankini、camikini、granny bikini）：https://en.wikipedia.org/wiki/Bikini_variants | 已看 |
+| 鎖子甲比基尼：https://en.wikipedia.org/wiki/Chainmail_bikini | 已看 |
+
+繞頸綁帶、高腰、運動款比基尼和標「奇幻自訂」的項目沒有找到能確認用法的頁面，所以不附連結。

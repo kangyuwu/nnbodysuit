@@ -1,6 +1,6 @@
 ---
 name: nnbodysuit
-description: 恩恩的緊身衣參考庫：以劍星（Stellar Blade）為主要範本，整理中西方奇幻與科幻 3A 遊戲的緊身衣、駕駛服、甲下內襯設計，拆成底衣、分割線、材質、發光線、配色、盔甲逐片組裝六類積木，附 28 條英文提示詞和隨機抽籤規則。用在「Boss 現身咆哮後，鏡頭轉到恩恩，內層緊身衣上逐片穿甲」或爆衣後留下的內襯。使用者說「用 nnbodysuit」「緊身衣」「內層緊身衣穿甲」「穿甲」時使用。
+description: 恩恩的緊身衣參考庫：以劍星（Stellar Blade）為主要範本，整理中西方奇幻與科幻 3A 遊戲的緊身衣、駕駛服、甲下內襯設計，拆成底衣、分割線、材質、發光線、配色、盔甲逐片組裝六類積木，附 28 條英文提示詞和隨機抽籤規則；另有女泳裝系列 12 項和比基尼系列 12 項（只有女泳裝 1～6 符合遮蓋規則，其餘要岡育解除遮蓋規則才用）。用在「Boss 現身咆哮後，鏡頭轉到恩恩，內層緊身衣上逐片穿甲」或爆衣後留下的內襯。使用者說「用 nnbodysuit」「緊身衣」「內層緊身衣穿甲」「穿甲」「泳裝」「比基尼」時使用。
 ---
 
 # nnbodysuit：緊身衣參考庫
@@ -19,10 +19,12 @@ description: 恩恩的緊身衣參考庫：以劍星（Stellar Blade）為主要
 3. **不裸露、不像內衣**：不寫 naked、nude、exposed skin、lingerie、bikini、bodystocking。胸口不開大洞，腰側不挖空。
 4. **不高衩**：腿部開口不往上收，臀部兩側不開衩。
 5. **真人寫實、不美肌**：`photorealistic, natural skin texture, no beauty filter, no retouching`。
-6. **臉不能換**：變身、穿甲、爆衣時一律加 `same face throughout, her expression shifts gradually`。照片一律拍側臉特寫（nnreels 硬規則第 4 條）。
+6. **臉不能換**：變身、穿甲、爆衣時一律加 `same face throughout, her expression shifts gradually`。恩恩第一次入鏡是側臉特寫，之後角度可以換，但身體和視線朝 Boss（nnreels 硬規則第 4、12 條，站位見 nnblocking）。
 7. **提示詞不寫遊戲名、角色名、服裝商品名**：用設計語言描述，例如寫 `a glossy emerald-green high-collar bodysuit with white forearm guards`，不寫遊戲或角色的名字。
 8. **慢慢變化**：盔甲逐片扣上，寫 `one piece at a time`、`in sequence`，不要一瞬間整套出現。
 9. 成品照 nnreels 硬規則第 8 條：先接好整支，再用 RIFE 補幀到 48fps，輕量輸出。
+10. **J 罩杯曲線要看得出來**（nnreels 硬規則第 7 條，2026-12-30 岡育加）：緊身衣全包也一樣，曲線靠布料貼身和盔甲順著身形塑形表現，不靠露膚；胸口照樣用不透明高領布料遮好。小滴生成加 `her J-cup curves clearly shaping the opaque high-neck fabric, sculpted armor following her curves`；給 Muse 不寫罩杯，改寫 `pronounced hourglass silhouette, fitted suit and sculpted armor following her curves`（盡量，不保證）。
+11. **泳裝和比基尼**：第十一、十二節的女泳裝 7～12 和比基尼 1～12 跟第 1、3、4 條衝突，只有岡育明確解除遮蓋規則時才用；預設只用女泳裝 1～6。
 
 ## 二、用在哪一段
 
@@ -222,12 +224,58 @@ she stands in her fitted bodysuit, the lines on it light up one by one; then arm
 | 27 | 影片：轉場 | `the camera turns from the roaring boss back to her side profile, wind from the roar blowing her hair forward` |
 | 28 | 影片：收尾 | `fully armored, she walks forward toward the boss, the suit lines glowing steadily, same face throughout, rigid shapes, no morphing, no flicker` |
 
-## 十一、和其他 nn 技能的關係
+## 十一、女泳裝系列（12 項，2026-12-30 新增）
+
+可以接奇幻盔甲：泳裝當內層，盔甲照第七節逐片扣上；或爆衣後留下泳裝式內襯。「遮蓋規則」欄：✅＝符合第一節硬規則和 nnreels 硬規則第 3 條，可以直接用；❌＝跟遮蓋規則衝突，**只有岡育明確解除遮蓋規則時才用**。
+
+| 編號 | 中文 | 說明 | 英文提示詞 | 遮蓋規則 | 來源 |
+|---|---|---|---|---|---|
+| 1 | 長袖全身潛水衣 | 從脖子包到腳踝的整件式潛水衣，霧面橡膠質感 | `a sleek full-length neoprene wetsuit with long sleeves and a high zip collar, covering her torso, hips and thighs, full-length legs down to her boots, no high-cut, fully opaque` | ✅ | [Wetsuit](https://en.wikipedia.org/wiki/Wetsuit) |
+| 2 | 全身競速泳衣 | 高科技壓縮布料的全身款競速泳衣，表面有拼接焊線 | `a full-body competition racing swimsuit of glossy compression fabric with bonded seams, covering her torso, hips and thighs, full-length legs down to her boots, no high-cut, fully opaque` | ✅ | [LZR Racer](https://en.wikipedia.org/wiki/LZR_Racer) |
+| 3 | 高領長袖防曬連身泳衣＋長泳褲 | 衝浪防曬衣的高領長袖上身，接同色全長泳褲 | `a high-neck long-sleeve rash-guard swimsuit with matching full-length swim leggings, covering her torso, hips and thighs, full-length legs down to her boots, no high-cut, fully opaque` | ✅ | [Rash guard](https://en.wikipedia.org/wiki/Rash_guard) |
+| 4 | 全包式泳裝 | 長版上衣加全長泳褲，包到手腕和腳踝（不寫頭巾） | `a full-coverage swimsuit with a long fitted tunic top and full-length swim leggings, covering her torso, hips and thighs, full-length legs down to her boots, no high-cut, fully opaque` | ✅ | [Burkini](https://en.wikipedia.org/wiki/Burkini) |
+| 5 | 鱗片紋全身泳衣 | 魚鱗壓紋、虹彩光澤的全身泳衣，像人魚皮 | `a full-length high-neck swimsuit with embossed iridescent fish-scale texture, long sleeves, covering her torso, hips and thighs, full-length legs down to her boots, no high-cut, fully opaque` | ✅ | 奇幻自訂 |
+| 6 | 水晶鑲邊高領連身泳衣＋長泳褲 | 高領泳衣的領口和腰線鑲水晶，接全長泳褲 | `a high-neck long-sleeve swimsuit with crystal trim along the collar and waistline, matching full-length swim leggings, covering her torso, hips and thighs, full-length legs down to her boots, no high-cut, fully opaque` | ✅ | 奇幻自訂 |
+| 7 | 及膝競速泳衣 | 包到膝蓋的競速泳衣 | `a kneeskin competition swimsuit of matte compression fabric, covering her torso, hips and thighs down to the knees, fully opaque` | ❌ 只符合 nnreels 第 3 條；不符合本庫第 1 條「褲管延伸到靴子」 | [Swimsuit（kneeskin）](https://en.wikipedia.org/wiki/Swimsuit) |
+| 8 | 短袖短褲潛水衣 | 短袖、短褲管的潛水衣 | `a short-sleeve spring wetsuit with short legs` | ❌ 大腿露出 | [Wetsuit（spring suit）](https://en.wikipedia.org/wiki/Wetsuit) |
+| 9 | 經典連身泳衣 | 最常見的一件式泳衣 | `a classic one-piece tank swimsuit` | ❌ 腿部開口、大腿露出 | [One-piece swimsuit](https://en.wikipedia.org/wiki/One-piece_swimsuit) |
+| 10 | 挖背競技連身泳衣 | 背後 Y 字挖背的競技泳衣 | `an athletic racerback one-piece swimsuit` | ❌ 背部挖空、大腿露出 | [One-piece swimsuit（racerback）](https://en.wikipedia.org/wiki/One-piece_swimsuit) |
+| 11 | 鱗甲連身泳衣 | 金屬小鱗片排成的連身泳衣，可直接接盔甲 | `a one-piece swimsuit made of small overlapping metal scales with a high neck` | ❌ 大腿露出 | 奇幻自訂 |
+| 12 | 珍珠鑲邊人魚連身泳衣 | 珍珠和貝殼鑲邊的連身泳衣 | `a one-piece swimsuit with pearl and seashell trim, soft pearlescent sheen` | ❌ 大腿露出 | 奇幻自訂 |
+
+## 十二、比基尼系列（12 項，2026-12-30 新增）
+
+**整個系列都跟遮蓋規則衝突**（露出腹部和大腿，也違反第一節第 3 條「不寫 bikini」），全部 ❌，只有岡育明確解除遮蓋規則時才用。可以接盔甲：盔甲照第七節扣在外面。
+
+| 編號 | 中文 | 說明 | 英文提示詞 | 來源 |
+|---|---|---|---|---|
+| 1 | 三角比基尼 | 兩片三角形上身＋綁帶下身，最早的比基尼樣式 | `a classic triangle bikini` | [Bikini](https://en.wikipedia.org/wiki/Bikini) |
+| 2 | 細帶比基尼 | 細繩綁帶、布料最少的款式 | `a string bikini` | [Bikini variants](https://en.wikipedia.org/wiki/Bikini_variants) |
+| 3 | 平口抹胸比基尼 | 一圈平口布包住胸口，沒有肩帶 | `a bandeau bikini` | [Bikini variants](https://en.wikipedia.org/wiki/Bikini_variants) |
+| 4 | 背心式比基尼（坦基尼） | 上身是包到腹部的背心，下身是比基尼褲 | `a tankini with a fitted tank top and bikini bottoms` | [Bikini variants](https://en.wikipedia.org/wiki/Bikini_variants) |
+| 5 | 細肩帶小可愛比基尼 | 上身是細肩帶小可愛 | `a camikini with a camisole top and bikini bottoms` | [Bikini variants](https://en.wikipedia.org/wiki/Bikini_variants) |
+| 6 | 四角褲比基尼 | 比基尼上身配四角短褲 | `a bikini top with boy-short bottoms` | [Bikini variants（granny bikini）](https://en.wikipedia.org/wiki/Bikini_variants) |
+| 7 | 繞頸綁帶比基尼 | 上身用繞過脖子的綁帶固定 | `a halterneck bikini` | 自訂 |
+| 8 | 高腰比基尼 | 下身褲頭拉到肚臍附近 | `a high-waisted bikini` | 自訂 |
+| 9 | 運動款比基尼 | 運動內衣式上身，寬肩帶 | `a sporty bikini with a crop-top style top and wide straps` | 自訂 |
+| 10 | 鎖子甲比基尼 | 奇幻作品常見的金屬比基尼盔甲 | `a fantasy chainmail bikini armor` | [Chainmail bikini](https://en.wikipedia.org/wiki/Chainmail_bikini) |
+| 11 | 水晶鑲邊比基尼 | 邊緣鑲水晶、會折光 | `a bikini with crystal trim that catches the light` | 奇幻自訂 |
+| 12 | 珍珠貝殼比基尼 | 人魚風的貝殼上身和珍珠串 | `a mermaid-style seashell bikini with pearl strands` | 奇幻自訂 |
+
+### 和遮蓋規則衝突的項目（一覽）
+
+- 女泳裝：7 及膝競速泳衣（只違反本庫第 1 條的全長褲管）、8 短袖短褲潛水衣、9 經典連身泳衣、10 挖背競技連身泳衣、11 鱗甲連身泳衣、12 珍珠鑲邊人魚連身泳衣。
+- 比基尼：1～12 全部。
+- 可以直接用的只有女泳裝 1～6。
+- 第一節硬規則和 nnreels 硬規則第 3 條（爆衣留下的內襯遮住上身、臀部和大腿、不高衩）、變身 B 的緊身衣要完整遮住上身、臀部和大腿，都**沒有改**。抽籤時預設只抽女泳裝 1～6。
+
+## 十三、和其他 nn 技能的關係
 
 - **nnmagic**：爆衣魔法後留下的內襯，改用本庫抽到的緊身衣描述，但保留 nnmagic 的安全寫法。
 - **nnelement**：材質對照見第五節。
 - **nnequipment**：穿甲時的盔甲廓形。
-- **nnreels**：之後要併入時，可以新增「池子 T：緊身衣」。目前沒有改 nnreels。
+- **nnreels**：之後要併入時再新增緊身衣池子（池子 T 已經給 nnblocking 站位角度用了）。目前 nnreels 沒有本庫的副本。
+- **nnblocking**：站位和鏡頭角度。
 
 ## 來源
 
